@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>quantum-computing-research/quantum-error-mitigation — Estudos</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="./css/paleta_cores.css" />
+    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/nav_bar.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+    <link rel="stylesheet" href="./css/studies.css" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon-32x32.png">
+</head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-43GLSN1HZQ"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-43GLSN1HZQ');
+</script>
+
+<body>
+    <header class="navbar">
+        <div class="wrap">
+            <!-- Link extra à esquerda -->
+            <a class="repo-link" href="https://quantum-computing-research.github.io?utm_source=child_repo&utm_medium=navbar&utm_campaign=studies"
+                title="Repositório Central">⚛</a>
+
+            <div class="brand"><a href="./index.html">Homepage</a></div>
+            <nav class="nav">
+                <a href="./references.html">References</a>
+                <a href="./studies.html">Studies</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="main-wide">
+        <div class="layout" id="studiesLayout">
+            <aside class="sidebar">
+                <input id="q" class="search" placeholder="Filter notebooks..." />
+                <ul id="tree" class="tree"></ul>
+            </aside>
+            <section class="viewer">
+                <iframe id="viewer" src=""></iframe>
+            </section>
+            <aside class="notebook-tools">
+                <button id="btnFullscreen" title="Expand view">⛶</button>
+                <button id="btnToggleSidebar" title="Toggle sidebar">⇆</button>
+                <button id="btnCollapseCells" class="proof-only" title="Collapse all cells">−</button>
+                <button id="btnExpandCells" class="proof-only" title="Expand all cells">+</button>
+            </aside>
+        </div>
+    </main>
+
+    <!-- injeta a árvore apenas nesta página -->
+    <script>
+        window.TREE_DATA = {"type": "dir", "name": "src", "path": "", "children": [{"type": "dir", "name": "Clifford Regression", "path": "Clifford Regression", "children": [{"type": "file", "name": "01-Simulator.ipynb", "path": "Clifford Regression/01-Simulator.ipynb", "nb_html": "Clifford Regression/01-Simulator.html"}, {"type": "file", "name": "02-Harmony.ipynb", "path": "Clifford Regression/02-Harmony.ipynb", "nb_html": "Clifford Regression/02-Harmony.html"}, {"type": "file", "name": "03-Aria-BuiltInErrorMitigation.ipynb", "path": "Clifford Regression/03-Aria-BuiltInErrorMitigation.ipynb", "nb_html": "Clifford Regression/03-Aria-BuiltInErrorMitigation.html"}, {"type": "file", "name": "03-Aria.ipynb", "path": "Clifford Regression/03-Aria.ipynb", "nb_html": "Clifford Regression/03-Aria.html"}, {"type": "file", "name": "04-Comparacao_Resultados.ipynb", "path": "Clifford Regression/04-Comparacao_Resultados.ipynb", "nb_html": "Clifford Regression/04-Comparacao_Resultados.html"}, {"type": "file", "name": "05-GS_NoiseModel-Aborted-Cost.ipynb", "path": "Clifford Regression/05-GS_NoiseModel-Aborted-Cost.ipynb", "nb_html": "Clifford Regression/05-GS_NoiseModel-Aborted-Cost.html"}, {"type": "file", "name": "05-GS_Noisy_Simulator-Copy1.ipynb", "path": "Clifford Regression/05-GS_Noisy_Simulator-Copy1.ipynb", "nb_html": "Clifford Regression/05-GS_Noisy_Simulator-Copy1.html"}, {"type": "file", "name": "05-GS_Noisy_Simulator.ipynb", "path": "Clifford Regression/05-GS_Noisy_Simulator.ipynb", "nb_html": "Clifford Regression/05-GS_Noisy_Simulator.html"}, {"type": "file", "name": "06-AriaCorrection.ipynb", "path": "Clifford Regression/06-AriaCorrection.ipynb", "nb_html": "Clifford Regression/06-AriaCorrection.html"}, {"type": "file", "name": "07-HarmonyCorrection.ipynb", "path": "Clifford Regression/07-HarmonyCorrection.ipynb", "nb_html": "Clifford Regression/07-HarmonyCorrection.html"}]}, {"type": "dir", "name": "clifford-data-regression-qiskit", "path": "clifford-data-regression-qiskit", "children": [{"type": "file", "name": "Clifford_data_regression_Qiskit-Copy1.ipynb", "path": "clifford-data-regression-qiskit/Clifford_data_regression_Qiskit-Copy1.ipynb", "nb_html": "clifford-data-regression-qiskit/Clifford_data_regression_Qiskit-Copy1.html"}, {"type": "file", "name": "Clifford_data_regression_Qiskit.ipynb", "path": "clifford-data-regression-qiskit/Clifford_data_regression_Qiskit.ipynb", "nb_html": "clifford-data-regression-qiskit/Clifford_data_regression_Qiskit.html"}]}, {"type": "dir", "name": "vqe-error-mitigation", "path": "vqe-error-mitigation", "children": [{"type": "dir", "name": ".virtual_documents", "path": "vqe-error-mitigation/.virtual_documents", "children": [{"type": "dir", "name": "tutorials", "path": "vqe-error-mitigation/.virtual_documents/tutorials", "children": [{"type": "file", "name": "VQE.ipynb", "path": "vqe-error-mitigation/.virtual_documents/tutorials/VQE.ipynb", "nb_html": "vqe-error-mitigation/.virtual_documents/tutorials/VQE.html"}]}]}, {"type": "dir", "name": "in-progress", "path": "vqe-error-mitigation/in-progress", "children": [{"type": "file", "name": "APHY 660 -- Measurement Error Mitigation.ipynb", "path": "vqe-error-mitigation/in-progress/APHY 660 -- Measurement Error Mitigation.ipynb", "nb_html": "vqe-error-mitigation/in-progress/APHY 660 -- Measurement Error Mitigation.html"}, {"type": "file", "name": "APHY 660 -- VQE (Noisy).ipynb", "path": "vqe-error-mitigation/in-progress/APHY 660 -- VQE (Noisy).ipynb", "nb_html": "vqe-error-mitigation/in-progress/APHY 660 -- VQE (Noisy).html"}]}, {"type": "dir", "name": "tutorials", "path": "vqe-error-mitigation/tutorials", "children": [{"type": "file", "name": "VQE.ipynb", "path": "vqe-error-mitigation/tutorials/VQE.ipynb", "nb_html": "vqe-error-mitigation/tutorials/VQE.html"}]}]}]};
+    </script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
